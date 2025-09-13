@@ -1,0 +1,10 @@
+fastapi==0.114.2
+uvicorn[standard]==0.30.6
+youtube-transcript-api==0.6.2
+faiss-cpu==1.8.0.post1
+transformers==4.43.4
+sentence-transformers==3.0.1
+pydantic==2.9.0
+torch>=2.1.0
+yt-dlp==2025.1.26
+openai-whisper==20231117
