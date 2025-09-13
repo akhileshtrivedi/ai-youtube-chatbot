@@ -1,4 +1,4 @@
-# AI YouTube Chatbot
+# 🎥 Introducing ConversaTube – An AI-Powered YouTube Companion
 
 ## Quickstart (Local Dev)
 ### Backend
@@ -24,7 +24,7 @@ If you see `'vite' is not recognized`, it means devDependencies were not install
 cd docker
 docker-compose up --build
 ```
-# AI YouTube Chatbot
+# 🎥 Introducing ConversaTube – An AI-Powered YouTube Companion
 
 ## Whisper fallback (when no YouTube captions)
 - Installs: `yt-dlp`, `openai-whisper` (requires **FFmpeg** on PATH).
